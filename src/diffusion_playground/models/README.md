@@ -37,7 +37,7 @@ The architecture roughly looks as follows:
 
 ### Properties ❓
 
-- 3,321,475 parameters
+- 3,443,649 parameters
 - 64 base channels (after init convolution)
 - 2 down-/up-sampling blocks each
 - Sinusoidal time embeddings
@@ -97,7 +97,7 @@ CNNDenoiser as described above, just with a slightly larger architecture
 
 - Base Channels: 128 (instead of 64)
 - Number of down-/up-sampling blocks each 3 (instead of 2)
-- Number of parameters 53,441,795 (instead of 3,321,475)
+- Number of parameters 55,506,305 (instead of 3,443,649)
 
 <img src="../../../docs/models/cnn-denoiser-large/schema.svg">
 

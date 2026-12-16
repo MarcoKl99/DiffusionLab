@@ -25,7 +25,7 @@ We follow the idea of the **U-Net architecture** with the following details:
 
 - Base channels: 32
 - Time embedding dimension: 128
-- Total parameters: 858,305
+- Total parameters: 889,313
 
 ### Time Conditioning
 

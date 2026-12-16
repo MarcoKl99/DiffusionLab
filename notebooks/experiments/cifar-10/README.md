@@ -52,7 +52,7 @@ Input
 -> Out-Conv
 ```
 
-➡️ Total number of parameters: 13M
+➡️ Total number of parameters: 13,549,955
 
 **Backbone-Configuration:** 128 Base-Channels
 
@@ -117,7 +117,7 @@ Input
 -> Out-Conv
 ```
 
-➡️ Total number of parameters: 58M
+➡️ Total number of parameters: 60,760,963
 
 ### Results
 
@@ -135,7 +135,7 @@ experiments.
 
 <img src="./evaluation/CNNDenoiserLargeAttention/samples_epoch_275.png">
 
-The samples are way more recognizable, compared to the result of the 8M model (CNNDenoiser)
+The samples are way more recognizable, compared to the result of the 13,549,955-parameter model (CNNDenoiser)
 above. A significantly better performance can be seen at `Automobile` and `Horse` compared
 to the other classes. Still, the images lack realism.
 
@@ -199,7 +199,7 @@ Decoder: 2 x 3 = 6 Conv Blocks
 -> Total: 6 + 3 + 6 = 15 Conv Blocks
 ```
 
-➡️ Total number of parameters: 172M
+➡️ Total number of parameters: 172,356,739
 
 ### Results
 
@@ -275,7 +275,7 @@ Input
 -> Out-Conv
 ```
 
-➡️ Total number of parameters: 237M
+➡️ Total number of parameters: 237,526,403
 
 ### New Residual Connections within Down-/Up-Blocks
 
@@ -343,7 +343,7 @@ colleague and further decrease as well 😉.
 ## CNNDenoiser15 - EMA Evaluation
 
 The training of the smaller CNNDenoiser15 model with a total of
-15 Conv Blocks and 172M parameters led to the following FID- and
+15 Conv Blocks and 172,356,739 parameters led to the following FID- and
 (Training-)Loss-Curves.
 
 Note: Due to vRAM restrictions, the number of samples used for
@@ -522,7 +522,7 @@ Input
 -> Out-Conv
 ```
 
-➡️ Total number of parameters: 302M
+➡️ Total number of parameters: 302,696,067
 
 ### Results
 
